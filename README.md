@@ -1,5 +1,8 @@
 # TuneFeed
 
+> Archived mirror of a group project for CITS3403 (UWA) done with [@Griffin-Hudson](https://github.com/Griffin-Hudson) and other teammates. Original repo at [Griffin-Hudson/CITS-3403-Project](https://github.com/Griffin-Hudson/CITS-3403-Project). Kept here for portfolio purposes, code and history are unchanged.
+
+
 **TuneFeed** is a music discovery and beat marketplace built for CITS3403 at the University of Western Australia. Producers upload beats; listeners discover them through a vertical scroll feed, like and save tracks, leave comments, and follow producers.
 
 ## Features
